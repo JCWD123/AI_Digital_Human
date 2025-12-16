@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+celery
+redis
+torch
+torchaudio
+numpy
+librosa
+scipy
+matplotlib
+tensorboard
+jieba
+pypinyin
+soundfile
